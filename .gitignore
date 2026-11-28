@@ -4,3 +4,7 @@
 *.bin
 *.elf
 *.hex
+STM32 4 Katmanlı PCB/
+docs/images/stm32_eval_dual_view.jpg
+docs/images/Ekran*
+tools/esp32-swd-flasher/build/

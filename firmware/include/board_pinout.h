@@ -1,7 +1,7 @@
 /**
  * @file board_pinout.h
- * @brief STM32 Industrial Evaluation Board Hardware Pin Mappings
- * @author Kadir Mercan (Mercan Studio)
+ * @brief STM32 Development Board Hardware Pin Mappings
+ * @author Kadir Mercan
  */
 
 #ifndef BOARD_PINOUT_H

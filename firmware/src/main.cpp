@@ -1,10 +1,10 @@
 /**
  * @file main.cpp
- * @brief STM32 Industrial Evaluation Board Firmware with Modbus RTU Slave
- * @author Kadir Mercan (Mercan Studio)
+ * @brief STM32 Development Board Reference Firmware with Modbus RTU Slave
+ * @author Kadir Mercan
  *
  * ARCHITECTURAL SPECIFICATION:
- * - Target MCU: STMicroelectronics STM32F103RDT6 (ARM Cortex-M3 @ 72 MHz)
+ * - Target MCU: STMicroelectronics STM32 Cortex-M Reference Profile
  * - Industrial Fieldbus: Half-duplex RS-485 with hardware directional control (DE/RE)
  * - Industrial Protocol: Modbus RTU Slave (Device Address: 0x01, 115200 8N1)
  * - Mixed-Signal AFE: Dual-channel 12-bit ADC conditioning and DAC1 analog output
@@ -51,7 +51,7 @@ void setup(void) {
     Serial.println("  MCU      : STMicroelectronics STM32F103RDT6 (72 MHz) ");
     Serial.println("  Fieldbus : Isolated RS-485 Modbus RTU Slave (Addr: 1)");
     Serial.println("  Features : Op-Amp AFE, 12-bit ADC, DAC1 Voltage Gen  ");
-    Serial.println("  Author   : Kadir Mercan (Mercan Studio)              ");
+    Serial.println("  Author   : Kadir Mercan                                ");
     Serial.println("=======================================================\n");
 
     // 2. Initialize GPIOs
